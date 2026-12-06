@@ -3,17 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Александр Сахно — сайты, приложения и ИИ-агенты</title>
-<meta name="description" content="Портфолио Александра Сахно: сайты, мини-приложения в Telegram и ИИ-агенты.">
-<meta name="theme-color" content="#fafaf9">
-<meta property="og:title" content="Александр Сахно — сайты, приложения и ИИ-агенты">
-<meta property="og:description" content="Шесть проектов: сайты, мини-приложение для бара и ИИ-агент. Всё открывается по ссылке.">
+<title>Александр Сахно — сайты, Telegram-приложения и сервисы под ключ</title>
+<meta name="description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Александр Сахно — сайты, боты и ИИ-агенты">
+<meta property="og:description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
 <link rel="canonical" href="https://onkhas1.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://onkhas1.github.io/portfolio/">
 <meta property="og:image" content="https://onkhas1.github.io/portfolio/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Александр Сахно — сайты, боты и ИИ-агенты">
+<meta name="twitter:description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
+<meta name="twitter:image" content="https://onkhas1.github.io/portfolio/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script>document.documentElement.classList.add('js','grid-on')</script>
@@ -21,13 +26,14 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap"></noscript>
 <style>
 :root{
-  --paper:#fafaf9;
-  --line:#dfe4ee;        /* волосяные линии сетки */
-  --line-2:#c9d1e0;
-  --ink:#0b0b0c;
-  --ink-2:#55585f;
-  --blue:#2340ff;        /* единственный акцент: целые плоскости */
-  --on-blue:#ffffff;
+  --paper:#f7f6f2;
+  --line:#e2e0d8;        /* волосяные линии сетки */
+  --line-2:#cbc8be;
+  --ink:#0e0f11;
+  --ink-2:#54575f;
+  --accent:#e8441f;      /* Swiss International Orange */
+  --accent-dark:#c93312;
+  --on-accent:#ffffff;
   --text:'Onest',-apple-system,'Segoe UI',sans-serif;
   --ease:cubic-bezier(.16,1,.3,1);
   --g:20px;              /* шаг ритма */
@@ -37,14 +43,16 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scrollbar-color:var(--ink) var(--paper)}
 body{background:var(--paper);color:var(--ink);font:17px/1.55 var(--text);-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .6s var(--ease);
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:0;transition:opacity .6s var(--ease);
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
   background-size:var(--bg,var(--g)) var(--bg,var(--g));background-position:var(--bgx,0) 0}
 .grid-on body::before{opacity:1}
-::selection{background:var(--blue);color:var(--on-blue)}
+#gridFx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s var(--ease)}
+.grid-on #gridFx{opacity:1}
+::selection{background:var(--accent);color:var(--on-accent)}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wrap{max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
@@ -56,8 +64,8 @@ a{color:inherit}
 .bar nav a:hover{color:var(--ink)}
 .tg{display:inline-flex;align-items:center;gap:10px;background:none;border:0;font:inherit;color:var(--ink-2);cursor:pointer;min-height:44px}
 .tg i{position:relative;width:34px;height:20px;border:1.5px solid var(--ink);flex:none}
-.tg i::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;background:var(--ink);transition:transform .35s var(--ease)}
-.tg[aria-pressed="true"] i::after{transform:translateX(14px);background:var(--blue)}
+.tg i::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;background:var(--ink);transition:transform .35s var(--ease),background .25s var(--ease)}
+.tg[aria-pressed="true"] i::after{transform:translateX(14px);background:var(--accent)}
 .tg:hover{color:var(--ink)}
 
 /* ---------- Клеточная азбука ---------- */
@@ -80,55 +88,66 @@ a{color:inherit}
 .inside li:last-child{border-bottom:1px solid var(--line-2)}
 .inside b{font-weight:500}
 .inside span{color:var(--ink-2)}
-.lede{font-size:clamp(19px,1.8vw,24px);line-height:1.45;max-width:30ch;letter-spacing:-.01em}
+.lede{font-size:clamp(19px,1.8vw,24px);line-height:1.45;max-width:32ch;letter-spacing:-.01em}
 .lede span{color:var(--ink-2)}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:calc(var(--g)*2)}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:0 28px;background:var(--ink);color:var(--paper);font:500 18px/1 var(--text);text-decoration:none;transition:background .25s var(--ease)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:calc(var(--g)*2)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 26px;background:var(--ink);color:var(--paper);font:500 17px/1 var(--text);text-decoration:none;transition:background .25s var(--ease)}
 .btn svg{width:20px;height:20px;flex:none}
-.btn:hover{background:var(--blue)}
-.ln{font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--line-2);padding-bottom:3px}
-.ln:hover{border-color:var(--blue);color:var(--blue)}
+.btn:hover{background:var(--accent);color:var(--on-accent)}
+.ln{font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--line-2);padding-bottom:3px;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.ln:hover{border-color:var(--accent);color:var(--accent)}
 
-/* синяя плоскость с живым демо */
-.plane{background:var(--blue);color:var(--on-blue);padding:calc(var(--g)*2);display:grid;justify-items:center;gap:calc(var(--g)*1)}
-.device{position:relative;width:min(100%,330px);background:var(--ink);border-radius:38px;padding:9px}
+/* контрастная плоскость с живым демо */
+.plane{background:#111215;color:#f7f6f2;border-top:6px solid var(--accent);padding:calc(var(--g)*2);display:grid;justify-items:center;gap:calc(var(--g)*1)}
+.device{position:relative;width:min(100%,330px);background:#000;border:1px solid #2a2c32;border-radius:38px;padding:9px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .device iframe{display:block;width:100%;height:clamp(480px,58vh,560px);border:0;border-radius:30px;background:#fff}
-.tap{position:absolute;inset:9px;z-index:2;display:none;align-items:flex-end;justify-content:center;padding-bottom:80px;border:0;border-radius:30px;background:linear-gradient(transparent 50%,rgba(11,11,12,.55));cursor:pointer;font:500 17px/1 var(--text);color:var(--ink)}
+.tap{position:absolute;inset:9px;z-index:2;display:none;align-items:flex-end;justify-content:center;padding-bottom:80px;border:0;border-radius:30px;background:linear-gradient(transparent 50%,rgba(14,15,17,.65));cursor:pointer;font:500 17px/1 var(--text);color:var(--ink)}
 .tap span{padding:16px 22px;background:var(--paper)}
 .device.on .tap{display:none!important}
 @media (hover:none){.tap{display:flex}.device iframe{height:min(520px,66svh)}}
-.plane p{display:flex;justify-content:space-between;gap:16px;width:min(100%,330px);font-size:14px}
-.plane p a{color:var(--on-blue)}
+.plane p{display:flex;justify-content:space-between;gap:16px;width:min(100%,330px);font-size:14px;color:#b4b7c0}
+.plane p a{color:var(--accent);font-weight:500;text-decoration:none;border-bottom:1px solid rgba(232,68,31,.45)}
+.plane p a:hover{color:#fff;border-color:#fff}
 
 /* ---------- Разделы ---------- */
 .sec{padding-top:calc(var(--g)*7)}
 .sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(32px,5vw,80px);align-items:end;padding-bottom:calc(var(--g)*1);border-bottom:1px solid var(--ink)}
 h2{font:700 clamp(36px,5vw,64px)/1 var(--text);letter-spacing:-.035em}
 h2 .sec-t{width:auto;height:clamp(34px,4.4vw,56px);max-width:100%}
-.sec-h p{color:var(--ink-2);max-width:42ch}
+.sec-h p{color:var(--ink-2);max-width:44ch}
+
+/* вкладки фильтрации работ */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;padding:calc(var(--g)*1.25) 0 calc(var(--g)*.5)}
+.tab{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:500 15px/1 var(--text);cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease)}
+.tab span{font-size:13px;opacity:.65}
+.tab:hover{border-color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.tab[aria-selected="true"] span{opacity:.9}
 
 /* работы */
 .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:calc(var(--g)*2) clamp(32px,5vw,80px);padding:calc(var(--g)*3) 0;border-bottom:1px solid var(--line-2)}
-.work:last-child{border-bottom:0}
+.work[hidden]{display:none}
+.work.last-vis{border-bottom:0}
 h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
-.meta{margin-top:10px;font-size:15px;color:var(--blue);font-weight:500}
+.meta{margin-top:10px;font-size:15px;color:var(--accent);font-weight:500}
 .work p.d{margin-top:calc(var(--g)*1);color:var(--ink-2);max-width:48ch}
 .work .lns{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:calc(var(--g)*1.5)}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--g)*1)}
-.shots img{border-radius:22px;background:#eef0f4}
+.shots img{border-radius:22px;background:#e6e4dc;border:1px solid var(--line)}
 .shots.web{grid-template-columns:minmax(0,3.3fr) minmax(0,1fr);align-items:end}
 .shots.web img:first-child{border-radius:10px}
+.shots.web img:last-child{border-radius:16px}
 
 /* как работаем */
 .steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 calc(var(--g)*1.5);counter-reset:s}
 .steps li{padding-top:calc(var(--g)*1.5);counter-increment:s}
-.steps .n{width:auto;height:calc(var(--g)*3.5);margin-bottom:calc(var(--g)*1)}
+.steps .n{width:auto;height:calc(var(--g)*3.5);margin-bottom:calc(var(--g)*1);color:var(--accent)}
 .steps b{display:block;font-size:20px;letter-spacing:-.015em}
 .steps p{margin-top:6px;color:var(--ink-2);font-size:16px}
 
-/* о себе и вопросы */
+/* о себе */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(var(--g)*3) clamp(32px,5vw,80px);padding-top:calc(var(--g)*2.5)}
-.about blockquote{font-size:clamp(21px,2vw,26px);line-height:1.45;letter-spacing:-.015em}
+.about blockquote{font-size:clamp(20px,1.9vw,25px);line-height:1.45;letter-spacing:-.015em}
 .about.solo{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
 .me{list-style:none;align-self:start}
 .me li{padding:calc(var(--g)*.75) 0;border-top:1px solid var(--line-2);font-size:16px}
@@ -143,9 +162,10 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
 .end .cells .cg{stroke:#2a2c31}
 .end .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(var(--g)*2) clamp(32px,5vw,80px);margin-top:calc(var(--g)*3);align-items:end}
 .end .lede span{color:#a3a6ad}
-.end .btn{background:var(--blue);color:var(--on-blue)}
+.end .btn{background:var(--accent);color:var(--on-accent)}
 .end .btn:hover{background:var(--paper);color:var(--ink)}
 .end .ln{border-color:#4a4d55}
+.end .ln:hover{border-color:var(--accent);color:var(--accent)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:calc(var(--g)*5);padding-top:calc(var(--g)*1);border-top:1px solid #2a2c31;font-size:14px;color:#8d9098}
 
 /* ---------- Адаптив ---------- */
@@ -170,10 +190,11 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
   .plane{padding:calc(var(--g)*2) 16px}
   .btn{width:100%;justify-content:center}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .cells.wait .k{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .cells.wait .k{opacity:1}#gridFx{display:none}}
 </style>
 </head>
 <body>
+<canvas id="gridFx" aria-hidden="true"></canvas>
 
 <header class="wrap bar">
   <b>Александр Сахно</b>
@@ -181,6 +202,7 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
     <a href="#work">Работы</a>
     <a href="#how">Как работаю</a>
     <a href="#about">Обо мне</a>
+    <a href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
     <button class="tg" type="button" aria-pressed="true" id="gridBtn"><i aria-hidden="true"></i>Сетка</button>
     <a class="keep" href="https://t.me/onkhas" target="_blank" rel="noopener">Telegram</a>
   </nav>
@@ -194,32 +216,54 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
     </h1>
     <div class="hero-row">
       <div class="hl">
-        <p class="lede">Делаю сайты, мини-приложения в Telegram и ИИ-агентов, которые берут на себя рутину. <span>Работаю в Claude Code: от первой идеи до рабочей ссылки, которую можно открыть с телефона.</span></p>
+        <p class="lede">Делаю сайты, Telegram-приложения и сервисы под ключ. <span>Беру на себя всё: от идеи и дизайна до домена, оплаты и поддержки после запуска — без вашей головной боли.</span></p>
         <div class="acts">
-          <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Написать в Telegram</a>
+          <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить проект в Telegram</a>
           <a class="ln" href="#work">Смотреть работы</a>
+          <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
         </div>
-        <ul class="inside" aria-label="Что делаю">
-          <li><b>Сайты</b><span>от визитки до сайта-журнала</span></li>
-          <li><b>Мини-приложения</b><span>меню, бронь и лояльность в Telegram</span></li>
-          <li><b>ИИ-агенты</b><span>дайджесты, сверка фактов, черновики</span></li>
-          <li><b>Поддержка</b><span>обновляю после запуска</span></li>
+        <ul class="inside" aria-label="Как я работаю">
+          <li><b>Под ключ</b><span>придумываю, собираю, подключаю домен и оплату</span></li>
+          <li><b>Быстрый старт</b><span>сначала показываю живое демо на ваших данных</span></li>
+          <li><b>Без головной боли</b><span>сам решаю вопросы с хостингом и правками</span></li>
+          <li><b>Сопровождение</b><span>обновляю меню, цены, разделы и акции после запуска</span></li>
         </ul>
       </div>
       <div class="plane">
         <div class="device"><button class="tap" type="button"><span>Попробовать</span></button><iframe src="manufaktura/" title="Мини-приложение бара «Мануфактура»" loading="eager"></iframe></div>
-        <p><span>Приложение бара «Мануфактура», жмите куда угодно</span><a href="manufaktura/" target="_blank" rel="noopener">На весь экран</a></p>
+        <p><span>Живое приложение бара «Мануфактура»</span><a href="manufaktura/" target="_blank" rel="noopener">На весь экран</a></p>
       </div>
     </div>
   </section>
 
   <section class="wrap sec" id="work" aria-labelledby="h-work">
-    <div class="sec-h"><h2 id="h-work"><span class="sr">Работы</span><svg class="cells sec-t wait" data-text="РАБОТЫ" data-on="view" aria-hidden="true"></svg></h2><p>Шесть проектов: часть для клиентов, часть мои собственные. Всё открывается по ссылке.</p></div>
-    <article class="work">
+    <div class="sec-h"><h2 id="h-work"><span class="sr">Работы</span><svg class="cells sec-t wait" data-text="РАБОТЫ" data-on="view" aria-hidden="true"></svg></h2><p>Семь проектов: сайты, приложения в Telegram и веб-сервисы. Всё можно открыть и покликать прямо сейчас.</p></div>
+
+    <div class="tabs" role="tablist" aria-label="Фильтр проектов">
+      <button class="tab" type="button" role="tab" aria-selected="true" data-filter="all">Все <span>7</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="commercial">Коммерческие <span>3</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="services">Сервисы и ИИ <span>3</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="prototypes">Прототипы <span>2</span></button>
+    </div>
+
+    <article class="work" data-cats="commercial">
+      <div>
+        <h3>Сайт ресторана «Люрасса»</h3>
+        <p class="meta">Коммерческий запуск · Сайт под ключ</p>
+        <p class="d">Заменил старую Тильду на полноценный сайт ресторана — меню на 140 блюд с карточками, залы, история дома, кондитерская с конструктором коробки конфет и бронь. Перенёс на независимый хостинг и подключил домен.</p>
+        <p class="lns"><a class="ln" href="https://lurassa.ru" target="_blank" rel="noopener">lurassa.ru</a></p>
+      </div>
+      <div class="shots web">
+        <img src="img/lurassa-d.png" width="1440" height="900" alt="Сайт ресторана «Люрасса» на компьютере: меню и карточки блюд" loading="lazy">
+        <img src="img/lurassa-m.png" width="390" height="844" alt="Сайт ресторана «Люрасса» на телефоне" loading="lazy">
+      </div>
+    </article>
+
+    <article class="work" data-cats="commercial services">
       <div>
         <h3>Мини-приложение бара «Мануфактура»</h3>
-        <p class="meta">Мини-приложение · Telegram · Барнаул</p>
-        <p class="d">Приложение бара-кухни в доме купца Морозова прямо в Telegram: меню с фотографиями, бронь стола и «Книга образцов», где каждая настойка — лоскут ткани, а гости растут от покупателя до купца 1-й гильдии. Открывается по QR на столе, скачивать ничего не нужно.</p>
+        <p class="meta">Коммерческий запуск · Telegram Mini App</p>
+        <p class="d">Меню с фотографиями, бронь стола и программа лояльности прямо внутри Telegram. Открывается по QR со стола, скачивать ничего не нужно — уже работает в боте заведения.</p>
         <p class="lns"><a class="ln" href="https://t.me/manufacturabar_bot/app" target="_blank" rel="noopener">Открыть в Telegram</a></p>
       </div>
       <div class="shots">
@@ -228,35 +272,51 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
         <img src="img/app-booking.webp" width="780" height="1688" alt="Форма брони: имя, телефон, день, время и число гостей" loading="lazy">
       </div>
     </article>
-    <article class="work">
+
+    <article class="work" data-cats="prototypes">
       <div>
-        <h3>Сайт студии йоги «Сибирская долина»</h3>
-        <p class="meta">Сайт · Барнаул · запуск в ноябре</p>
-        <p class="d">Сайт для студии йоги и ретритов: расписание занятий, ретриты в Сибирской долине и на Горном Алтае, бронь места с оплатой. Расписание и заявки студия ведёт сама через простую админку.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/yoga-sibdolina/" target="_blank" rel="noopener">Открыть превью</a></p>
+        <h3>VINOKMA — витрина дегустаций сомелье</h3>
+        <p class="meta">Прототип · Промо-витрина</p>
+        <p class="d">Интерактивная афиша декабря для винных вечеров — пять смен света при прокрутке, 3D-этикетки с описанием вин, календарь дат и быстрая бронь места.</p>
+        <p class="lns"><a class="ln" href="https://onkhas1.github.io/vinokma-demo/" target="_blank" rel="noopener">Открыть витрину</a></p>
       </div>
       <div class="shots web">
-        <img src="img/yoga-d.webp" width="1600" height="1000" alt="Первый экран сайта студии йоги на компьютере: ретрит «Несколько дней в тишине» и фото преподавателей" loading="lazy">
-        <img src="img/yoga-m.webp" width="780" height="1688" alt="Сайт студии йоги на телефоне" loading="lazy">
+        <img src="img/vinokma-d.png" width="1440" height="900" alt="Витрина VINOKMA на компьютере: первый экран и афиша декабря" loading="lazy">
+        <img src="img/vinokma-m.png" width="390" height="844" alt="Витрина VINOKMA на телефоне" loading="lazy">
       </div>
     </article>
-    <article class="work">
+
+    <article class="work" data-cats="services">
       <div>
-        <h3>Сайт выездного бара Negroni</h3>
-        <p class="meta">Сайт</p>
-        <p class="d">Сайт для выездного бара. Хотелось, чтобы он ощущался как журнал, который приятно листать. Внутри калькулятор вечера, а заявка сразу приходит в Telegram.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/negroni-bar/" target="_blank" rel="noopener">Открыть сайт</a></p>
+        <h3>Сервис со встроенной оплатой по СБП</h3>
+        <p class="meta">Веб-сервис · Оплата и сервер</p>
+        <p class="d">Интерактивная страница с мгновенной покупкой по QR-коду через СБП. Собрал всё целиком: интерфейс, серверную часть, приём оплаты и автоматическую проверку статусов.</p>
+        <p class="lns"><a class="ln" href="https://onkhas1.github.io/Lumen/" target="_blank" rel="noopener">Открыть сервис</a></p>
       </div>
       <div class="shots web">
-        <img src="img/negroni-d.webp" width="1600" height="1000" alt="Обложка сайта Negroni на компьютере" loading="lazy">
-        <img src="img/negroni-m.webp" width="780" height="1688" alt="Сайт Negroni на телефоне" loading="lazy">
+        <img src="img/sbp-d.png" width="1440" height="900" alt="Интерактивное звёздное небо со СБП-оплатой на компьютере" loading="lazy">
+        <img src="img/sbp-m.png" width="390" height="844" alt="Веб-сервис со СБП-оплатой на телефоне" loading="lazy">
       </div>
     </article>
-    <article class="work">
+
+    <article class="work" data-cats="prototypes">
       <div>
-        <h3>Еженедельный дайджест платежей</h3>
-        <p class="meta">ИИ-агент · Claude Code</p>
-        <p class="d">Каждое воскресенье агент сам собирает новости о платежах и AML, сверяет их с источниками и пишет выпуск по шаблону. Я проверяю спорные факты и правлю текст. На странице кейса видно, что было в источнике и что вышло в выпуске.</p>
+        <h3>AEGIS WORLD — P2P-витрина игровых предметов</h3>
+        <p class="meta">Прототип · Торговый интерфейс</p>
+        <p class="d">Концепт площадки обмена с эскроу-логикой — покупатель сам двигает ползунок цены, видит свою очередь в стакане и выставляет ордер на покупку.</p>
+        <p class="lns"><a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">Проекты на GitHub</a></p>
+      </div>
+      <div class="shots web">
+        <img src="img/aegis-d.png" width="1440" height="900" alt="Интерфейс AEGIS WORLD на компьютере: биржевой стакан и Buy Orders" loading="lazy">
+        <img src="img/aegis-m.png" width="390" height="844" alt="AEGIS WORLD на телефоне" loading="lazy">
+      </div>
+    </article>
+
+    <article class="work" data-cats="services">
+      <div>
+        <h3>Автоматический дайджест новостей</h3>
+        <p class="meta">ИИ-агент · Автоматизация</p>
+        <p class="d">Агент сам собирает и проверяет отраслевые новости, убирает лишнее и собирает готовый выпуск по расписанию — экономит часы ручного мониторинга каждую неделю.</p>
         <p class="lns"><a class="ln" href="https://onkhas1.github.io/ai-digest/" target="_blank" rel="noopener">Смотреть кейс</a></p>
       </div>
       <div class="shots web">
@@ -264,53 +324,43 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
         <img src="img/digest-m.webp" width="780" height="1688" alt="Кейс дайджеста на телефоне" loading="lazy">
       </div>
     </article>
-    <article class="work">
+
+    <article class="work last-vis" data-cats="commercial">
       <div>
-        <h3>Планка, каталог брендов одежды</h3>
-        <p class="meta">Сайт · шаблон</p>
-        <p class="d">Шаблон каталога небольших марок одежды под идею друга: витрина брендов, страница каждой марки и переход на её сайт за покупкой. Бренды и фото в шаблоне примерные.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/planka/" target="_blank" rel="noopener">Открыть сайт</a></p>
+        <h3>Сайт выездного бара Negroni</h3>
+        <p class="meta">Коммерческий запуск · Сайт-журнал</p>
+        <p class="d">Сайт-журнал для выездного коктейльного бара с калькулятором вечера для гостя и мгновенной отправкой заявки в Telegram.</p>
+        <p class="lns"><a class="ln" href="https://onkhas1.github.io/negroni-bar/" target="_blank" rel="noopener">Открыть сайт</a></p>
       </div>
       <div class="shots web">
-        <img src="img/planka-d.webp" width="1600" height="1000" alt="Главная Планки: крупный заголовок и фото вещей с ценами" loading="lazy">
-        <img src="img/planka-m.webp" width="780" height="1688" alt="Планка на телефоне" loading="lazy">
-      </div>
-    </article>
-    <article class="work">
-      <div>
-        <h3>Демо-сайты для бизнеса</h3>
-        <p class="meta">Сайты · демо</p>
-        <p class="d">Собираю сайт на реальных данных компании до первого разговора, чтобы владельцу было что открыть. Здесь два таких демо: груминг-салон и стейк-паб в Барнауле. Сами компании их не заказывали.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/demos/kati-pet/" target="_blank" rel="noopener">Груминг-салон</a><a class="ln" href="https://onkhas1.github.io/demos/krapiva/" target="_blank" rel="noopener">Стейк-паб</a></p>
-      </div>
-      <div class="shots web">
-        <img src="img/demos-d.webp" width="1600" height="1000" alt="Демо сайта груминг-салона на компьютере" loading="lazy">
-        <img src="img/demos-m.webp" width="780" height="1688" alt="Демо сайта стейк-паба на телефоне" loading="lazy">
+        <img src="img/negroni-d.webp" width="1600" height="1000" alt="Обложка сайта Negroni на компьютере" loading="lazy">
+        <img src="img/negroni-m.webp" width="780" height="1688" alt="Сайт Negroni на телефоне" loading="lazy">
       </div>
     </article>
   </section>
 
   <section class="wrap sec" id="how" aria-labelledby="h-how">
-    <div class="sec-h"><h2 id="h-how"><span class="sr">Как работаю</span><svg class="cells sec-t wait" data-text="КАК РАБОТАЮ" data-on="view" aria-hidden="true"></svg></h2><p>Без долгих брифов и презентаций.</p></div>
+    <div class="sec-h"><h2 id="h-how"><span class="sr">Как работаю</span><svg class="cells sec-t wait" data-text="КАК РАБОТАЮ" data-on="view" aria-hidden="true"></svg></h2><p>Вам не нужно писать ТЗ на 20 страниц и искать отдельно дизайнера, программиста и админа.</p></div>
     <ol class="steps">
-      <li><svg class="cells n wait" data-text="1" data-on="view" aria-hidden="true"></svg><b>Разбираюсь в задаче</b><p>Пары строк в Telegram хватит. Если нужно, созваниваемся минут на пятнадцать.</p></li>
-      <li><svg class="cells n wait" data-text="2" data-on="view" aria-hidden="true"></svg><b>Собираю демо</b><p>Сразу на ваших данных, чтобы обсуждать живую страницу.</p></li>
-      <li><svg class="cells n wait" data-text="3" data-on="view" aria-hidden="true"></svg><b>Правлю</b><p>Вношу правки по вашим комментариям, пока всё не встанет на место.</p></li>
-      <li><svg class="cells n wait" data-text="4" data-on="view" aria-hidden="true"></svg><b>Запускаю</b><p>Публикую, показываю, как обновлять, и остаюсь на связи.</p></li>
+      <li><svg class="cells n wait" data-text="1" data-on="view" aria-hidden="true"></svg><b>Погружаюсь в задачу</b><p>Хватит голосового или пары строк в Telegram. Сам задам нужные вопросы и предложу решение.</p></li>
+      <li><svg class="cells n wait" data-text="2" data-on="view" aria-hidden="true"></svg><b>Показываю живое демо</b><p>Быстро собираю рабочий прототип на ваших данных, чтобы вы видели результат, а не макеты.</p></li>
+      <li><svg class="cells n wait" data-text="3" data-on="view" aria-hidden="true"></svg><b>Довожу до идеала</b><p>Вношу правки, проверяю всё на телефоне и компьютере, подключаю формы, бронь или оплату.</p></li>
+      <li><svg class="cells n wait" data-text="4" data-on="view" aria-hidden="true"></svg><b>Запускаю и сопровождаю</b><p>Ставлю на хостинг, привязываю домен и остаюсь на связи: обновляю тексты, меню и цены.</p></li>
     </ol>
   </section>
 
   <section class="wrap sec" id="about" aria-labelledby="h-about">
-    <div class="sec-h"><h2 id="h-about"><span class="sr">Обо мне</span><svg class="cells sec-t wait" data-text="ОБО МНЕ" data-on="view" aria-hidden="true"></svg></h2><p>Откуда я пришёл в разработку.</p></div>
+    <div class="sec-h"><h2 id="h-about"><span class="sr">Обо мне</span><svg class="cells sec-t wait" data-text="ОБО МНЕ" data-on="view" aria-hidden="true"></svg></h2><p>Почему со мной спокойно работать.</p></div>
     <div class="about solo">
       <blockquote>
-        <p>Пять лет работал в барах, последние годы бар-менеджером: графики смен, заказы, отчёты, обучение команды. Сейчас ассистент руководителя и учусь на 3 курсе прикладной информатики. Код чаще пишет ИИ, а я ставлю задачу, проверяю результат и отвечаю за то, чтобы всё работало.</p>
+        <p>Пять лет я управлял барами и знаю бизнес изнутри: владельцу нужен рабочий инструмент, который приводит гостей и стабильно работает в пятницу вечером. Поэтому беру проект целиком — от первой идеи до запуска и дальнейшего сопровождения.</p>
         <footer>Александр Сахно</footer>
       </blockquote>
       <ul class="me">
-        <li><b>Бар-менеджер в прошлом</b><span>графики, закупки, команда</span></li>
-        <li><b>Claude Code каждый день</b><span>агенты, скиллы, MCP-серверы</span></li>
-        <li><b>Удалённо</b><span>всё решаем в Telegram</span></li>
+        <li><b>Один человек за всё</b><span>не придётся стыковать дизайнера, верстальщика и хостинг</span></li>
+        <li><b>Скорость за счёт ИИ</b><span>собираю за дни то, на что у студий уходят недели</span></li>
+        <li><b>Не пропадаю после запуска</b><span>беру на себя правки, обновления и поддержку</span></li>
+        <li><b>На связи в Telegram</b><span>спокойно, по делу и без лишней бюрократии</span></li>
       </ul>
     </div>
   </section>
@@ -321,13 +371,14 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
     <p class="sr">Напишите мне</p>
     <svg class="cells wait" data-text="НАПИШИТЕ" data-fit="ПРИЛОЖЕНИЯ" data-on="view" aria-hidden="true"></svg>
     <div class="row">
-      <p class="lede">Расскажите о проекте или вакансии, <span>отвечу в Telegram.</span></p>
+      <p class="lede">Нужен сайт, приложение или автоматизация? <span>Напишите в Telegram — обсудим задачу, и я предложу решение.</span></p>
       <div class="acts">
-        <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Написать в Telegram</a>
+        <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить проект в Telegram</a>
         <a class="ln" href="https://t.me/onkhas" target="_blank" rel="noopener">@onkhas</a>
+        <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">github.com/onkhas1</a>
       </div>
     </div>
-    <div class="foot"><span>© 2026 Александр Сахно</span><span>Фото блюд: бар «Мануфактура»</span></div>
+    <div class="foot"><span>© 2026 Александр Сахно</span><span>byonkhas@gmail.com</span></div>
   </div>
 </footer>
 
@@ -363,15 +414,12 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
     for (let x = 0; x <= fit; x++) grid += `M${x} 0V7`;
     for (let y = 0; y <= 7; y++) grid += `M0 ${y}H${fit}`;
     [...on].map(k => k.split(',').map(Number)).forEach(([x, y]) => {
-      // скругляем только открытые углы — как у штрихов Кроувела
       const t = !has(x, y - 1), b = !has(x, y + 1), l = !has(x - 1, y), r = !has(x + 1, y);
       const tl = t && l ? R : 0, tr = t && r ? R : 0, br = b && r ? R : 0, bl = b && l ? R : 0;
-      // соседние клетки чуть заходят друг на друга, чтобы штрих был сплошным, без швов сглаживания
       const E = .04, X0 = x - (l ? 0 : E), X1 = x + 1 + (r ? 0 : E), Y0 = y - (t ? 0 : E), Y1 = y + 1 + (b ? 0 : E);
       const d = `M${X0 + tl} ${Y0}H${X1 - tr}A${tr} ${tr} 0 0 1 ${X1} ${Y0 + tr}V${Y1 - br}A${br} ${br} 0 0 1 ${X1 - br} ${Y1}H${X0 + bl}A${bl} ${bl} 0 0 1 ${X0} ${Y1 - bl}V${Y0 + tl}A${tl} ${tl} 0 0 1 ${X0 + tl} ${Y0}Z`;
       paths += `<path class="k" style="--i:${x * 14 + y * 9 + (x * 7 % 5) * 6}" d="${d}"/>`;
     });
-    // диагонали: ромб на общем углу, чтобы штрих шёл непрерывно (И, Я, Ж)
     [...on].map(k => k.split(',').map(Number)).forEach(([x, y]) => {
       [[1, 1], [-1, 1]].forEach(([dx, dy]) => {
         if (!has(x + dx, y + dy) || has(x + dx, y) || has(x, y + dy)) return;
@@ -385,15 +433,84 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
   const svgs = [...document.querySelectorAll('svg.cells')];
   svgs.forEach(build);
 
-  // Шаг фоновой сетки = клетка заголовка: буквы и лист живут на одной сетке.
+  // Шаг фоновой сетки = клетка заголовка + динамический canvas.
   const hero = document.querySelector('.hero svg.cells'), root = document.documentElement;
+  let cellSize = 24, gridOffsetX = 0;
   function sync() {
     const r = hero.getBoundingClientRect(), cell = r.width / cols(hero.dataset.fit), bg = cell < 12 ? cell * 2 : cell;
+    cellSize = bg;
+    gridOffsetX = r.left % bg;
     root.style.setProperty('--bg', bg + 'px');
-    root.style.setProperty('--bgx', (r.left % bg) + 'px');
+    root.style.setProperty('--bgx', gridOffsetX + 'px');
   }
   sync(); addEventListener('resize', sync);
   if (document.fonts) document.fonts.ready.then(sync);
+
+  // Динамика сетки: живая подсветка ячеек под курсором и волна при клике
+  const canvas = document.getElementById('gridFx');
+  const ctx = canvas.getContext('2d');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cells = new Map();
+  let rafId = 0;
+
+  function resizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(innerWidth * dpr);
+    canvas.height = Math.floor(innerHeight * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  if (!reduceMotion && ctx) {
+    resizeCanvas();
+    addEventListener('resize', resizeCanvas);
+
+    function ignite(cx, cy, power) {
+      if (!root.classList.contains('grid-on') || cellSize <= 0) return;
+      const gx = Math.floor((cx - gridOffsetX) / cellSize);
+      const gy = Math.floor(cy / cellSize);
+      const key = gx + ',' + gy;
+      const cur = cells.get(key) || 0;
+      if (power > cur) cells.set(key, power);
+      if (!rafId) rafId = requestAnimationFrame(tick);
+    }
+
+    addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      ignite(e.clientX, e.clientY, 0.16);
+      ignite(e.clientX + cellSize, e.clientY, 0.06);
+      ignite(e.clientX - cellSize, e.clientY, 0.06);
+      ignite(e.clientX, e.clientY + cellSize, 0.06);
+      ignite(e.clientX, e.clientY - cellSize, 0.06);
+    }, { passive: true });
+
+    addEventListener('pointerdown', e => {
+      if (!root.classList.contains('grid-on') || cellSize <= 0) return;
+      for (let dx = -1; dx <= 1; dx++) {
+        for (let dy = -1; dy <= 1; dy++) {
+          ignite(e.clientX + dx * cellSize, e.clientY + dy * cellSize, dx === 0 && dy === 0 ? 0.24 : 0.11);
+        }
+      }
+    }, { passive: true });
+
+    function tick() {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      if (!root.classList.contains('grid-on')) {
+        cells.clear();
+        rafId = 0;
+        return;
+      }
+      for (const [k, alpha] of cells.entries()) {
+        const [gx, gy] = k.split(',').map(Number);
+        const x = gridOffsetX + gx * cellSize;
+        const y = gy * cellSize;
+        ctx.fillStyle = `rgba(232, 68, 31, ${alpha.toFixed(3)})`;
+        ctx.fillRect(x + 1, y + 1, Math.max(0, cellSize - 1), Math.max(0, cellSize - 1));
+        const next = alpha * 0.91;
+        if (next < 0.008) cells.delete(k);
+        else cells.set(k, next);
+      }
+      rafId = cells.size ? requestAnimationFrame(tick) : 0;
+    }
+  }
 
   const go = s => { s.classList.remove('wait'); s.classList.add('go'); };
   const later = svgs.filter(s => s.dataset.on === 'view');
@@ -408,6 +525,25 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
   btn.addEventListener('click', () => {
     const on = root.classList.toggle('grid-on'); btn.setAttribute('aria-pressed', on);
     try { localStorage.setItem('grid', on ? 'on' : 'off'); } catch {}
+  });
+
+  // Переключаемые вкладки фильтрации работ
+  const tabs = [...document.querySelectorAll('.tab')];
+  const works = [...document.querySelectorAll('#work .work')];
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.filter;
+      tabs.forEach(t => t.setAttribute('aria-selected', t === tab ? 'true' : 'false'));
+      let lastVisible = null;
+      works.forEach(w => {
+        w.classList.remove('last-vis');
+        const cats = (w.dataset.cats || '').split(' ');
+        const show = filter === 'all' || cats.includes(filter);
+        w.hidden = !show;
+        if (show) lastVisible = w;
+      });
+      if (lastVisible) lastVisible.classList.add('last-vis');
+    });
   });
 
   const dev = document.querySelector('.device');
