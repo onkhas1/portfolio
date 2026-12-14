@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Сахно Александр — AI-разработчик · Автоматизация и Vibe Coding</title>
+<meta name="description" content="Резюме Александра Сахно: AI-разработка, агентный харнес, автоматизация, Telegram Mini Apps, веб-сервисы с API и оплатой.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>document.documentElement.classList.add('js','grid-on')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap"></noscript>
+<style>
+:root{
+  --paper:#f7f6f2;
+  --line:#e2e0d8;
+  --line-2:#cbc8be;
+  --ink:#0e0f11;
+  --ink-2:#54575f;
+  --accent:#e8441f;
+  --on-accent:#ffffff;
+  --text:'Onest',-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --g:20px;
+  --gut:clamp(16px,4vw,64px);
+  --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scrollbar-color:var(--ink) var(--paper)}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--text);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:24px 24px}
+::selection{background:var(--accent);color:var(--on-accent)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;font-size:15px;border-bottom:1px solid var(--ink)}
+.bar b{font-weight:700}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.bar nav a{text-decoration:none;color:var(--ink-2)}
+.bar nav a:hover{color:var(--ink)}
+
+.hero{padding:calc(var(--g)*2.5) 0 calc(var(--g)*2)}
+.kicker{font-size:14px;font-weight:500;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+h1{margin-top:8px;font:700 clamp(34px,5vw,56px)/1.05 var(--text);letter-spacing:-.035em}
+.role{margin-top:10px;font-size:clamp(18px,2vw,22px);color:var(--ink-2);max-width:48ch}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:calc(var(--g)*1.5)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;background:var(--ink);color:var(--paper);font:500 16px/1 var(--text);text-decoration:none;transition:background .2s var(--ease)}
+.btn:hover{background:var(--accent);color:var(--on-accent)}
+.btn-alt{background:var(--paper);color:var(--ink);border:1px solid var(--ink)}
+.btn-alt:hover{background:var(--ink);color:var(--paper)}
+.ln{font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--line-2);padding-bottom:2px}
+.ln:hover{border-color:var(--accent);color:var(--accent)}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:calc(var(--g)*2)}
+.card{background:var(--paper);border:1px solid var(--line-2);border-top:3px solid var(--accent);padding:18px}
+.card b{display:block;font-size:20px;letter-spacing:-.02em}
+.card p{margin-top:6px;font-size:15px;color:var(--ink-2)}
+
+.sec{padding-top:calc(var(--g)*3.5)}
+.sec-t{font:700 clamp(22px,2.4vw,28px)/1.1 var(--text);letter-spacing:-.02em;padding-bottom:10px;border-bottom:1px solid var(--ink);margin-bottom:20px}
+.lead-p{max-width:74ch;font-size:17px;color:var(--ink)}
+
+.cases{display:grid;gap:20px}
+.case{background:var(--paper);border:1px solid var(--line-2);padding:20px}
+.case-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px 20px;flex-wrap:wrap}
+.case h3{font-size:20px;letter-spacing:-.015em}
+.case .meta{font-size:14px;color:var(--accent);font-weight:500}
+.stack{display:inline-block;margin-top:8px;padding:3px 9px;border:1px solid var(--line-2);font-size:13px;color:var(--ink-2)}
+.case ul{margin-top:12px;padding-left:18px;display:grid;gap:6px;color:var(--ink-2)}
+.case .links{margin-top:12px;display:flex;flex-wrap:wrap;gap:16px;font-size:15px}
+
+.exp-list{display:grid;gap:18px}
+.exp{border-bottom:1px solid var(--line-2);padding-bottom:18px}
+.exp:last-child{border-bottom:0}
+.exp ul{margin-top:10px;padding-left:18px;display:grid;gap:6px;color:var(--ink-2)}
+
+.skills{width:100%;border-collapse:collapse}
+.skills td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line-2);vertical-align:top}
+.skills td:first-child{width:230px;font-weight:600}
+.skills td:last-child{color:var(--ink-2)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:#eceae2;padding:1px 5px}
+
+.edu{background:var(--paper);border:1px solid var(--ink);padding:20px;display:grid;gap:8px}
+.foot{margin:calc(var(--g)*4) 0 calc(var(--g)*2);padding-top:16px;border-top:1px solid var(--line-2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink-2)}
+
+@media (max-width:820px){
+  .cards{grid-template-columns:1fr}
+  .skills tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line-2)}
+  .skills td{border-bottom:0;padding:2px 0}
+  .skills td:first-child{width:auto}
+}
+@media (max-width:560px){
+  .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap bar">
+  <b>Сахно Александр · CV</b>
+  <nav aria-label="Контакты">
+    <a href="https://onkhas.ru/" target="_blank" rel="noopener">Портфолио</a>
+    <a href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://t.me/onkhas" target="_blank" rel="noopener">@onkhas</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Резюме · Удалённо</p>
+    <h1>Сахно Александр</h1>
+    <p class="role">AI-разработчик, автоматизация процессов и Vibe Coding</p>
+    <div class="acts">
+      <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener">Написать в Telegram</a>
+      <a class="btn btn-alt" href="sakhno-ai-cv.pdf" download>Скачать PDF</a>
+      <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">github.com/onkhas1</a>
+      <a class="ln" href="mailto:byonkhas@gmail.com">byonkhas@gmail.com</a>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <b>5+ продуктов</b>
+        <p>Веб-сервисы, боты, API-интеграции и автоматизации, доведённые от идеи до деплоя</p>
+      </div>
+      <div class="card">
+        <b>AI-first стек</b>
+        <p>Ежедневная агентная разработка: Claude Code, Codex, Antigravity (Gemini), Cursor, MCP</p>
+      </div>
+      <div class="card">
+        <b>5 лет в управлении</b>
+        <p>Операционка, Битрикс24, iiko, работа с банками и перевод бизнес-задач в рабочие решения</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-t">О себе</h2>
+    <p class="lead-p">Учусь на 3 курсе прикладной информатики (бакалавриат), совмещая техническую базу с 5-летним управленческим опытом в операционке бизнеса. Специализируюсь на быстрой разработке и автоматизации с помощью AI-агентов: умею декомпозировать задачу, настраивать контекст и агентный харнес (<code>CLAUDE.md</code> / <code>AGENTS.md</code>, субагенты, MCP, скиллы, хуки), проверять сгенерированный код, интегрировать внешние REST API и доводить продукт до стабильной работы на сервере.</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-t">Ключевые проекты и кейсы</h2>
+    <div class="cases">
+      <article class="case">
+        <div class="case-top">
+          <h3>1. Веб-сервис с бэкендом и приёмом СБП-платежей по API</h3>
+          <span class="meta">Продакшен · Dockhost + GitHub Pages</span>
+        </div>
+        <span class="stack">Node/Backend · REST API (ITPay) · Webhooks · JSON DB · GitHub Pages</span>
+        <ul>
+          <li>Спроектировал и поднял с нуля серверную часть на Dockhost, разделив публичный фронтенд и защищённый бэкенд с хранением ключей в переменных окружения.</li>
+          <li>Интегрировал API платёжного шлюза по СБП: генерация QR-счетов, приём и валидация входящих вебхуков, фиксация статусов транзакций.</li>
+          <li>Провёл сквозное тестирование живых сценариев оплаты и healthcheck-мониторинг перед релизом.</li>
+        </ul>
+        <div class="links">
+          <a class="ln" href="https://onkhas1.github.io/Lumen/" target="_blank" rel="noopener">Открыть демо</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <h3>2. Коммерческий сайт ресторана «Люрасса» под ключ</h3>
+          <span class="meta">Коммерческий заказ · Yandex Object Storage</span>
+        </div>
+        <span class="stack">HTML5 / CSS3 / JS · Yandex Cloud (Object Storage) · DNS / SSL</span>
+        <ul>
+          <li>Разработал многостраничный адаптивный сайт под мобильный и десктопный трафик по требованиям заказчика (каталог на 140 блюд, залы, конструктор коробки конфет, формы брони).</li>
+          <li>Перенёс статику с конструктора на Yandex Object Storage, настроил привязку основного домена, DNS-записи и проверку отдачи страниц.</li>
+        </ul>
+        <div class="links">
+          <a class="ln" href="https://lurassa.ru" target="_blank" rel="noopener">lurassa.ru</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <h3>3. Telegram мини-приложение для бара «Мануфактура»</h3>
+          <span class="meta">Внедрено в работу · Telegram Mini Apps + Dockhost</span>
+        </div>
+        <span class="stack">Telegram WebApp · Bot API · GitHub · Автодеплой</span>
+        <ul>
+          <li>Собрал интерактивное мини-приложение (меню с фото, программа лояльности со званиями, бронирование столов) с быстрым мобильным UX.</li>
+          <li>Передал решение действующему бару: приложение подключили к рабочему боту заведения и настроили автодеплой на Dockhost.</li>
+        </ul>
+        <div class="links">
+          <a class="ln" href="https://t.me/manufacturabar_bot/app" target="_blank" rel="noopener">Открыть в Telegram</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <h3>4. Автоматический AI-агент аналитических дайджестов</h3>
+          <span class="meta">Автоматизация · GitHub Pages</span>
+        </div>
+        <span class="stack">LLM-агенты · Python · Пайплайн фильтрации · GitHub Pages</span>
+        <ul>
+          <li>Настроил регулярный пайплайн сбора, фильтрации и структурирования отраслевых новостей (платежи и high-risk) без ручного мониторинга.</li>
+          <li>Автоматизировал генерацию веб-витрины с еженедельными сводками и публикацией на GitHub Pages.</li>
+        </ul>
+        <div class="links">
+          <a class="ln" href="https://onkhas1.github.io/ai-digest/" target="_blank" rel="noopener">onkhas1.github.io/ai-digest</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-top">
+          <h3>5. Интерактивные веб-продукты и бэкенд-прототипы</h3>
+          <span class="meta">Технические кейсы</span>
+        </div>
+        <span class="stack">Python · Unit-тесты · GSAP ScrollTrigger · Steam Economy API</span>
+        <ul>
+          <li><b>Синхронизация складов и маркировки (Python):</b> сервис обработки мультисклада, расчёта остатков и привязки КИЗ с покрытием из 15 unit-тестов.</li>
+          <li><b>Афиша и бронирование для сомелье (VINOKMA):</b> витрина мероприятий с 3D-этикетками, календарём, GSAP-анимациями и быстрой бронью.</li>
+          <li><b>P2P-витрина цифровых активов (AEGIS WORLD):</b> прототип площадки с биржевым стаканом, ползунком Buy Orders и реальными данными предметов.</li>
+        </ul>
+        <div class="links">
+          <a class="ln" href="https://onkhas1.github.io/vinokma-demo/" target="_blank" rel="noopener">VINOKMA</a>
+          <a class="ln" href="https://onkhas1.github.io/negroni-bar/" target="_blank" rel="noopener">Negroni</a>
+          <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-t">Опыт работы</h2>
+    <div class="exp-list">
+      <div class="exp">
+        <div class="case-top">
+          <h3>Персональный ассистент руководителя · частный бизнес</h3>
+          <span class="meta">2024 — настоящее время</span>
+        </div>
+        <ul>
+          <li>Подготавливаю комплекты документов по запросам банков, проверяю платёжные реквизиты и закрывающие данные без расхождений.</li>
+          <li>Веду официальные обращения и апелляции от подачи до закрытия, контролирую дедлайны и структурирую операционную переписку.</li>
+        </ul>
+      </div>
+
+      <div class="exp">
+        <div class="case-top">
+          <h3>Помощник бармена → Бармен → Бар-менеджер · HoReCa</h3>
+          <span class="meta">2021 — 2026</span>
+        </div>
+        <ul>
+          <li>Выстроил внутреннюю базу знаний, регламенты смен и чек-листы для персонала в Битрикс24, ускорив ввод новых сотрудников.</li>
+          <li>Настраивал учёт, номенклатуру и технологические карты в системе iiko; вёл ежедневные финансовые и товарные сверки.</li>
+          <li>Управлял графиками и работой смены, проводил обучение персонала, закупал продукцию и вёл переговоры с поставщиками.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-t">Технический стек и навыки</h2>
+    <table class="skills">
+      <tr>
+        <td>AI и агентный харнес</td>
+        <td>Claude Code, Codex, Antigravity (Gemini), Cursor · настройка <code>CLAUDE.md</code> / <code>AGENTS.md</code>, субагентов, MCP-серверов, кастомных скиллов и хуков · проверка и отладка кода</td>
+      </tr>
+      <tr>
+        <td>Веб, код и автоматизация</td>
+        <td>HTML5 / CSS3, JavaScript (базовый), Python (изучаю и активно применяю с ИИ), REST API, Webhooks, Telegram Mini Apps / Bot API, GSAP, Git / GitHub</td>
+      </tr>
+      <tr>
+        <td>Инфраструктура и деплой</td>
+        <td>Dockhost, Yandex Cloud (Object Storage, DNS), GitHub Pages, работа с переменными окружения и логами сервера</td>
+      </tr>
+      <tr>
+        <td>Операционка и языки</td>
+        <td>Битрикс24, iiko, Excel / Google Таблицы (формулы, сводные таблицы, сверки) · Английский B1 (чтение техдокументации и переписка)</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-t">Образование и формат работы</h2>
+    <div class="edu">
+      <p><b>Алтайский государственный университет (АлтГУ)</b> — Прикладная информатика, бакалавриат, 3 курс (обучение продолжается, совмещается с полной или частичной занятостью).</p>
+      <p><b>Формат:</b> строго удалённая работа (гибкий график или частичная занятость 10–20 ч/нед). Готов к тестовым заданиям и проверке на реальных задачах.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Сахно Александр</span>
+  <span>Telegram: @onkhas · byonkhas@gmail.com</span>
+</footer>
+</body>
+</html>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Александр Сахно — сайты, Telegram-приложения и сервисы под ключ</title>
-<meta name="description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
+<title>Александр Сахно — сайты, Telegram-приложения и автоматизация под ключ</title>
+<meta name="description" content="Делаю сайты, мини-приложения в Telegram и автоматизацию для бизнеса и экспертов под ключ. Сначала живое демо на ваших данных, затем договор и запуск.">
 <meta name="theme-color" content="#f7f6f2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Александр Сахно — сайты, боты и ИИ-агенты">
-<meta property="og:description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
+<meta property="og:title" content="Александр Сахно — сайты, Telegram-приложения и автоматизация под ключ">
+<meta property="og:description" content="Делаю сайты, мини-приложения в Telegram и автоматизацию для бизнеса и экспертов под ключ. Сначала живое демо на ваших данных, затем договор и запуск.">
 <link rel="canonical" href="https://onkhas.ru/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://onkhas.ru/">
@@ -16,8 +16,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Александр Сахно — сайты, боты и ИИ-агенты">
-<meta name="twitter:description" content="Разрабатываю сайты, мини-приложения в Telegram и веб-сервисы под ключ — от идеи и дизайна до запуска, оплаты и дальнейшего сопровождения.">
+<meta name="twitter:title" content="Александр Сахно — сайты, Telegram-приложения и автоматизация под ключ">
+<meta name="twitter:description" content="Делаю сайты, мини-приложения в Telegram и автоматизацию для бизнеса и экспертов под ключ. Сначала живое демо на ваших данных, затем договор и запуск.">
 <meta name="twitter:image" content="https://onkhas.ru/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,16 +27,16 @@
 <style>
 :root{
   --paper:#f7f6f2;
-  --line:#e2e0d8;        /* волосяные линии сетки */
+  --line:#e2e0d8;
   --line-2:#cbc8be;
   --ink:#0e0f11;
   --ink-2:#54575f;
-  --accent:#e8441f;      /* Swiss International Orange */
+  --accent:#e8441f;
   --accent-dark:#c93312;
   --on-accent:#ffffff;
   --text:'Onest',-apple-system,'Segoe UI',sans-serif;
   --ease:cubic-bezier(.16,1,.3,1);
-  --g:20px;              /* шаг ритма */
+  --g:20px;
   --gut:clamp(16px,4vw,64px);
   --max:1240px;
 }
@@ -59,7 +59,7 @@ a{color:inherit}
 /* ---------- Верхняя строка ---------- */
 .bar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;font-size:15px}
 .bar b{font-weight:700;letter-spacing:-.01em}
-.bar nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px)}
+.bar nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px)}
 .bar nav a{text-decoration:none;color:var(--ink-2)}
 .bar nav a:hover{color:var(--ink)}
 .tg{display:inline-flex;align-items:center;gap:10px;background:none;border:0;font:inherit;color:var(--ink-2);cursor:pointer;min-height:44px}
@@ -82,15 +82,13 @@ a{color:inherit}
 .hero h1 .cells + .cells{margin-top:calc(var(--g)*1)}
 .hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(var(--g)*2) clamp(32px,5vw,80px);margin-top:calc(var(--g)*3);align-items:stretch}
 .hl{display:flex;flex-direction:column}
-.inside{list-style:none;margin-top:auto;padding-top:calc(var(--g)*3)}
-.inside li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px;padding:calc(var(--g)*.75) 0;border-top:1px solid var(--line-2);font-size:15px}
-.inside li:first-child{border-top:1px solid var(--ink)}
-.inside li:last-child{border-bottom:1px solid var(--line-2)}
-.inside b{font-weight:500}
-.inside span{color:var(--ink-2)}
-.lede{font-size:clamp(19px,1.8vw,24px);line-height:1.45;max-width:32ch;letter-spacing:-.01em}
+.facts{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:auto;padding-top:calc(var(--g)*2.5)}
+.facts li{padding-top:12px;border-top:2px solid var(--ink)}
+.facts b{display:block;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.facts span{display:block;margin-top:2px;font-size:14px;color:var(--ink-2)}
+.lede{font-size:clamp(19px,1.75vw,23px);line-height:1.45;max-width:34ch;letter-spacing:-.01em}
 .lede span{color:var(--ink-2)}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:calc(var(--g)*2)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:calc(var(--g)*1.75)}
 .btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 26px;background:var(--ink);color:var(--paper);font:500 17px/1 var(--text);text-decoration:none;transition:background .25s var(--ease)}
 .btn svg{width:20px;height:20px;flex:none}
 .btn:hover{background:var(--accent);color:var(--on-accent)}
@@ -138,6 +136,22 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
 .shots.web img:first-child{border-radius:10px}
 .shots.web img:last-child{border-radius:16px}
 
+/* цены */
+.tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--g)*1.25);margin-top:calc(var(--g)*2)}
+.tier{background:var(--paper);border:1px solid var(--line-2);padding:calc(var(--g)*1.5);display:flex;flex-direction:column;gap:12px}
+.tier.featured{border-top:4px solid var(--accent);border-color:var(--ink)}
+.tier-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.tier h3{font-size:clamp(21px,2vw,26px)}
+.tier-time{font-size:14px;color:var(--ink-2);font-weight:500}
+.tier-price{font-size:clamp(24px,2.4vw,30px);font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.tier.featured .tier-price{color:var(--accent)}
+.tier p{color:var(--ink-2);font-size:16px}
+.support-bar{margin-top:calc(var(--g)*1.25);padding:calc(var(--g)*1.25) calc(var(--g)*1.5);border:1px solid var(--ink);background:var(--paper);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.support-bar b{font-size:19px;letter-spacing:-.01em}
+.support-bar span{color:var(--ink-2);font-size:16px}
+.support-bar strong{font-size:20px;color:var(--accent);white-space:nowrap}
+.pricing-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:calc(var(--g)*1.5);font-size:16px;color:var(--ink-2)}
+
 /* как работаем */
 .steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 calc(var(--g)*1.5);counter-reset:s}
 .steps li{padding-top:calc(var(--g)*1.5);counter-increment:s}
@@ -146,16 +160,25 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
 .steps p{margin-top:6px;color:var(--ink-2);font-size:16px}
 
 /* о себе */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(var(--g)*3) clamp(32px,5vw,80px);padding-top:calc(var(--g)*2.5)}
-.about blockquote{font-size:clamp(20px,1.9vw,25px);line-height:1.45;letter-spacing:-.015em}
-.about.solo{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
-.me{list-style:none;align-self:start}
-.me li{padding:calc(var(--g)*.75) 0;border-top:1px solid var(--line-2);font-size:16px}
-.me li:first-child{border-top:0}
-.me li:last-child{border-bottom:1px solid var(--line-2)}
-.me b{display:block;font-weight:500}
-.me span{color:var(--ink-2);font-size:15px}
-.about blockquote footer{margin-top:calc(var(--g)*1.5);font-size:15px;color:var(--ink-2)}
+.about{display:grid;grid-template-columns:280px minmax(0,1fr);gap:calc(var(--g)*2) clamp(32px,5vw,72px);padding-top:calc(var(--g)*2.5);align-items:start}
+.portrait-wrap{overflow:hidden;border:1px solid var(--ink);border-top:4px solid var(--accent);background:#18191c}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;display:block}
+.about-body{display:flex;flex-direction:column;gap:calc(var(--g)*1.75)}
+.about blockquote{font-size:clamp(19px,1.75vw,23px);line-height:1.45;letter-spacing:-.015em;max-width:48ch}
+.about blockquote footer{margin-top:calc(var(--g)*.75);font-size:15px;color:var(--ink-2)}
+.me{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--g)*1) calc(var(--g)*2)}
+.me li{padding-top:12px;border-top:1px solid var(--line-2);font-size:16px}
+.me b{display:block;font-weight:600}
+.me span{display:block;margin-top:3px;color:var(--ink-2);font-size:15px}
+
+/* вопросы */
+.faq{margin-top:calc(var(--g)*2);border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line-2)}
+.faq summary{list-style:none;cursor:pointer;padding:calc(var(--g)*1.1) 0;font-size:clamp(18px,1.5vw,21px);font-weight:500;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--accent);font-weight:400;flex:none;transition:transform .2s var(--ease)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:calc(var(--g)*1.25);color:var(--ink-2);max-width:66ch;font-size:16px}
 
 /* финал */
 .end{margin-top:calc(var(--g)*8);background:var(--ink);color:var(--paper);padding:calc(var(--g)*5) 0 calc(var(--g)*2)}
@@ -169,13 +192,17 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:calc(var(--g)*5);padding-top:calc(var(--g)*1);border-top:1px solid #2a2c31;font-size:14px;color:#8d9098}
 
 /* ---------- Адаптив ---------- */
-@media (max-width:900px){
-  .hero-row,.sec-h,.work,.about,.about.solo,.end .row{grid-template-columns:1fr}
+@media (max-width:960px){
+  .hero-row,.sec-h,.work,.about,.end .row,.tiers{grid-template-columns:1fr}
   .hl{display:contents}
   .hero-row .plane{order:2}
-  .inside{order:3;padding-top:0}
+  .facts{order:3;padding-top:0}
+  .portrait-wrap{max-width:280px}
   .steps{grid-template-columns:1fr 1fr;gap:calc(var(--g)*2) calc(var(--g)*2)}
   .bar nav a:not(.keep){display:none}
+}
+@media (max-width:620px){
+  .facts,.me{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   body{font-size:16px}
@@ -200,9 +227,9 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
   <b>Александр Сахно</b>
   <nav aria-label="Разделы">
     <a href="#work">Работы</a>
+    <a href="#pricing">Цены</a>
     <a href="#how">Как работаю</a>
-    <a href="#about">Обо мне</a>
-    <a href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
+    <a href="#faq">Вопросы</a>
     <button class="tg" type="button" aria-pressed="true" id="gridBtn"><i aria-hidden="true"></i>Сетка</button>
     <a class="keep" href="https://t.me/onkhas" target="_blank" rel="noopener">Telegram</a>
   </nav>
@@ -210,47 +237,45 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
 
 <main>
   <section class="wrap hero" aria-labelledby="h1">
-    <h1 id="h1"><span class="sr">Сайты и приложения</span>
+    <h1 id="h1"><span class="sr">Сайты и приложения под ключ</span>
       <svg class="cells wait" data-text="САЙТЫ И" data-fit="ПРИЛОЖЕНИЯ" aria-hidden="true"></svg>
       <svg class="cells wait" data-text="ПРИЛОЖЕНИЯ" data-fit="ПРИЛОЖЕНИЯ" aria-hidden="true"></svg>
     </h1>
     <div class="hero-row">
       <div class="hl">
-        <p class="lede">Делаю сайты, Telegram-приложения и сервисы под ключ. <span>Беру на себя всё: от идеи и дизайна до домена, оплаты и поддержки после запуска — без вашей головной боли.</span></p>
+        <p class="lede">Делаю сайты, мини-приложения в Telegram и автоматизацию для бизнеса и экспертов. <span>Беру проект целиком: дизайн, сборку, домен и поддержку.</span></p>
         <div class="acts">
-          <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить проект в Telegram</a>
+          <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить задачу в Telegram</a>
           <a class="ln" href="#work">Смотреть работы</a>
-          <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">GitHub</a>
+          <a class="ln" href="#pricing">Цены</a>
         </div>
-        <ul class="inside" aria-label="Как я работаю">
-          <li><b>Под ключ</b><span>придумываю, собираю, подключаю домен и оплату</span></li>
-          <li><b>Быстрый старт</b><span>сначала показываю живое демо на ваших данных</span></li>
-          <li><b>Без головной боли</b><span>сам решаю вопросы с хостингом и правками</span></li>
-          <li><b>Сопровождение</b><span>обновляю меню, цены, разделы и акции после запуска</span></li>
+        <ul class="facts" aria-label="Условия работы">
+          <li><b>2–10 дней</b><span>от идеи до запуска</span></li>
+          <li><b>Сначала демо</b><span>оплата после показа</span></li>
+          <li><b>По договору</b><span>чеки самозанятого</span></li>
         </ul>
       </div>
       <div class="plane">
         <div class="device"><button class="tap" type="button"><span>Попробовать</span></button><iframe src="manufaktura/" title="Мини-приложение бара «Мануфактура»" loading="eager"></iframe></div>
-        <p><span>Живое приложение бара «Мануфактура»</span><a href="manufaktura/" target="_blank" rel="noopener">На весь экран</a></p>
+        <p><span>Живой пример в Telegram. Можно покликать</span><a href="manufaktura/" target="_blank" rel="noopener">На весь экран</a></p>
       </div>
     </div>
   </section>
 
   <section class="wrap sec" id="work" aria-labelledby="h-work">
-    <div class="sec-h"><h2 id="h-work"><span class="sr">Работы</span><svg class="cells sec-t wait" data-text="РАБОТЫ" data-on="view" aria-hidden="true"></svg></h2><p>Семь проектов: сайты, приложения в Telegram и веб-сервисы. Всё можно открыть и покликать прямо сейчас.</p></div>
+    <div class="sec-h"><h2 id="h-work"><span class="sr">Работы</span><svg class="cells sec-t wait" data-text="РАБОТЫ" data-on="view" aria-hidden="true"></svg></h2><p>Пять рабочих проектов. Каждый можно открыть и проверить в деле прямо сейчас.</p></div>
 
     <div class="tabs" role="tablist" aria-label="Фильтр проектов">
-      <button class="tab" type="button" role="tab" aria-selected="true" data-filter="all">Все <span>7</span></button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="commercial">Коммерческие <span>3</span></button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="services">Сервисы и ИИ <span>3</span></button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="prototypes">Прототипы <span>2</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="true" data-filter="all">Все <span>5</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="sites">Сайты <span>3</span></button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="tg-ai">Telegram и боты <span>2</span></button>
     </div>
 
-    <article class="work" data-cats="commercial">
+    <article class="work" data-cats="sites">
       <div>
         <h3>Сайт ресторана «Люрасса»</h3>
-        <p class="meta">Коммерческий запуск · Сайт под ключ</p>
-        <p class="d">Заменил старую Тильду на полноценный сайт ресторана — меню на 140 блюд с карточками, залы, история дома, кондитерская с конструктором коробки конфет и бронь. Перенёс на независимый хостинг и подключил домен.</p>
+        <p class="meta">Коммерческий запуск · Сайт для ресторана</p>
+        <p class="d">Задача: уйти от старого конструктора к понятному сайту с большим меню и бронью. Собрал страницы залов и истории дома, каталог на 140 блюд, конструктор коробки конфет и формы заявки. Перенёс проект на независимый хостинг и привязал домен. Ресторан работает на этом сайте сейчас.</p>
         <p class="lns"><a class="ln" href="https://lurassa.ru" target="_blank" rel="noopener">lurassa.ru</a></p>
       </div>
       <div class="shots web">
@@ -259,11 +284,11 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
       </div>
     </article>
 
-    <article class="work" data-cats="commercial services">
+    <article class="work" data-cats="tg-ai">
       <div>
         <h3>Мини-приложение бара «Мануфактура»</h3>
         <p class="meta">Коммерческий запуск · Telegram Mini App</p>
-        <p class="d">Меню с фотографиями, бронь стола и программа лояльности прямо внутри Telegram. Открывается по QR со стола, скачивать ничего не нужно — уже работает в боте заведения.</p>
+        <p class="d">Задача: заменить бумажные карты и дать гостям бронь с лояльностью без установки отдельного приложения. Сделал каталог с фото, форму брони и механику сбора настоек со званиями. Приложение открывается по QR со стола прямо в рабочем боте бара.</p>
         <p class="lns"><a class="ln" href="https://t.me/manufacturabar_bot/app" target="_blank" rel="noopener">Открыть в Telegram</a></p>
       </div>
       <div class="shots">
@@ -273,11 +298,24 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
       </div>
     </article>
 
-    <article class="work" data-cats="prototypes">
+    <article class="work" data-cats="sites">
       <div>
-        <h3>VINOKMA — витрина дегустаций сомелье</h3>
+        <h3>Сайт выездного бара Negroni</h3>
+        <p class="meta">Коммерческий запуск · Сайт-журнал</p>
+        <p class="d">Задача: показать уровень выездного бара и сразу считать бюджет вечера для клиента. Сверстал сайт в журнальной подаче с калькулятором мероприятия и отправкой заявки в Telegram. Гость выбирает формат, а владелец получает заявку с готовыми параметрами.</p>
+        <p class="lns"><a class="ln" href="https://onkhas1.github.io/negroni-bar/" target="_blank" rel="noopener">Открыть сайт</a></p>
+      </div>
+      <div class="shots web">
+        <img src="img/negroni-d.webp" width="1600" height="1000" alt="Обложка сайта Negroni на компьютере" loading="lazy">
+        <img src="img/negroni-m.webp" width="780" height="1688" alt="Сайт Negroni на телефоне" loading="lazy">
+      </div>
+    </article>
+
+    <article class="work" data-cats="sites">
+      <div>
+        <h3>VINOKMA: афиша дегустаций сомелье</h3>
         <p class="meta">Прототип · Промо-витрина</p>
-        <p class="d">Интерактивная афиша декабря для винных вечеров — пять смен света при прокрутке, 3D-этикетки с описанием вин, календарь дат и быстрая бронь места.</p>
+        <p class="d">Задача: собрать афишу винных вечеров, где программа и запись понятны с телефона за минуту. Сделал смену фона при прокрутке, карточки с описанием вин, календарь дат и быструю бронь места. Пример аккуратной витрины для локального эксперта.</p>
         <p class="lns"><a class="ln" href="https://onkhas1.github.io/vinokma-demo/" target="_blank" rel="noopener">Открыть витрину</a></p>
       </div>
       <div class="shots web">
@@ -286,37 +324,11 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
       </div>
     </article>
 
-    <article class="work" data-cats="services">
-      <div>
-        <h3>Сервис со встроенной оплатой по СБП</h3>
-        <p class="meta">Веб-сервис · Оплата и сервер</p>
-        <p class="d">Интерактивная страница с мгновенной покупкой по QR-коду через СБП. Собрал всё целиком: интерфейс, серверную часть, приём оплаты и автоматическую проверку статусов.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/Lumen/" target="_blank" rel="noopener">Открыть сервис</a></p>
-      </div>
-      <div class="shots web">
-        <img src="img/sbp-d.png" width="1440" height="900" alt="Интерактивное звёздное небо со СБП-оплатой на компьютере" loading="lazy">
-        <img src="img/sbp-m.png" width="390" height="844" alt="Веб-сервис со СБП-оплатой на телефоне" loading="lazy">
-      </div>
-    </article>
-
-    <article class="work" data-cats="prototypes">
-      <div>
-        <h3>AEGIS WORLD — P2P-витрина игровых предметов</h3>
-        <p class="meta">Прототип · Торговый интерфейс</p>
-        <p class="d">Концепт площадки обмена с эскроу-логикой — покупатель сам двигает ползунок цены, видит свою очередь в стакане и выставляет ордер на покупку.</p>
-        <p class="lns"><a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">Проекты на GitHub</a></p>
-      </div>
-      <div class="shots web">
-        <img src="img/aegis-d.png" width="1440" height="900" alt="Интерфейс AEGIS WORLD на компьютере: биржевой стакан и Buy Orders" loading="lazy">
-        <img src="img/aegis-m.png" width="390" height="844" alt="AEGIS WORLD на телефоне" loading="lazy">
-      </div>
-    </article>
-
-    <article class="work" data-cats="services">
+    <article class="work last-vis" data-cats="tg-ai">
       <div>
         <h3>Автоматический дайджест новостей</h3>
-        <p class="meta">ИИ-агент · Автоматизация</p>
-        <p class="d">Агент сам собирает и проверяет отраслевые новости, убирает лишнее и собирает готовый выпуск по расписанию — экономит часы ручного мониторинга каждую неделю.</p>
+        <p class="meta">Автоматизация · Сбор данных</p>
+        <p class="d">Задача: перестать тратить несколько часов в неделю на ручной сбор отраслевых новостей. Настроил систему, которая по расписанию собирает источники, отсеивает дубли и публикует готовую сводку на веб-странице.</p>
         <p class="lns"><a class="ln" href="https://onkhas1.github.io/ai-digest/" target="_blank" rel="noopener">Смотреть кейс</a></p>
       </div>
       <div class="shots web">
@@ -324,44 +336,117 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
         <img src="img/digest-m.webp" width="780" height="1688" alt="Кейс дайджеста на телефоне" loading="lazy">
       </div>
     </article>
+  </section>
 
-    <article class="work last-vis" data-cats="commercial">
+  <section class="wrap sec" id="pricing" aria-labelledby="h-pricing">
+    <div class="sec-h"><h2 id="h-pricing"><span class="sr">Цены</span><svg class="cells sec-t wait" data-text="ЦЕНЫ" data-on="view" aria-hidden="true"></svg></h2><p>Понятная вилка по масштабу задачи. Точную сумму называю после короткого разбора в Telegram.</p></div>
+
+    <div class="tiers">
+      <article class="tier">
+        <div class="tier-top">
+          <h3>Сайт-визитка или афиша</h3>
+          <span class="tier-time">2–4 дня</span>
+        </div>
+        <div class="tier-price">от 10 000 ₽</div>
+        <p>Для экспертов, мероприятий и небольших проектов. Одна страница, услуги или расписание, кнопки связи, адаптация под телефон и публикация.</p>
+      </article>
+
+      <article class="tier featured">
+        <div class="tier-top">
+          <h3>Сайт для бизнеса под ключ</h3>
+          <span class="tier-time">5–10 дней</span>
+        </div>
+        <div class="tier-price">от 30 000 ₽</div>
+        <p>Несколько страниц, каталог или меню, бронь и заявки в Telegram, перенос с конструкторов, подключение домена и настройка хостинга.</p>
+      </article>
+
+      <article class="tier">
+        <div class="tier-top">
+          <h3>Telegram-бот или Mini App</h3>
+          <span class="tier-time">5–10 дней</span>
+        </div>
+        <div class="tier-price">от 25 000 ₽</div>
+        <p>Меню или каталог внутри Telegram, запись и бронь стола, программа лояльности и мгновенные уведомления владельцу.</p>
+      </article>
+
+      <article class="tier">
+        <div class="tier-top">
+          <h3>Автоматизация и интеграции</h3>
+          <span class="tier-time">3–7 дней</span>
+        </div>
+        <div class="tier-price">от 15 000 ₽</div>
+        <p>Сбор и обработка данных, дайджесты, парсеры, связки с таблицами и Telegram, подключение приёма оплат по СБП.</p>
+      </article>
+    </div>
+
+    <div class="support-bar">
       <div>
-        <h3>Сайт выездного бара Negroni</h3>
-        <p class="meta">Коммерческий запуск · Сайт-журнал</p>
-        <p class="d">Сайт-журнал для выездного коктейльного бара с калькулятором вечера для гостя и мгновенной отправкой заявки в Telegram.</p>
-        <p class="lns"><a class="ln" href="https://onkhas1.github.io/negroni-bar/" target="_blank" rel="noopener">Открыть сайт</a></p>
+        <b>Поддержка после запуска</b><br>
+        <span>Слежу за хостингом и стабильной работой, обновляю цены, меню, акции и вношу мелкие правки.</span>
       </div>
-      <div class="shots web">
-        <img src="img/negroni-d.webp" width="1600" height="1000" alt="Обложка сайта Negroni на компьютере" loading="lazy">
-        <img src="img/negroni-m.webp" width="780" height="1688" alt="Сайт Negroni на телефоне" loading="lazy">
-      </div>
-    </article>
+      <strong>от 3 000 ₽/мес</strong>
+    </div>
+
+    <div class="pricing-foot">
+      <span>Не уверены, какой формат подойдёт под вашу задачу?</span>
+      <a class="ln" href="https://t.me/onkhas" target="_blank" rel="noopener">Обсудить в Telegram</a>
+    </div>
   </section>
 
   <section class="wrap sec" id="how" aria-labelledby="h-how">
-    <div class="sec-h"><h2 id="h-how"><span class="sr">Как работаю</span><svg class="cells sec-t wait" data-text="КАК РАБОТАЮ" data-on="view" aria-hidden="true"></svg></h2><p>Вам не нужно писать ТЗ на 20 страниц и искать отдельно дизайнера, программиста и админа.</p></div>
+    <div class="sec-h"><h2 id="h-how"><span class="sr">Как работаю</span><svg class="cells sec-t wait" data-text="КАК РАБОТАЮ" data-on="view" aria-hidden="true"></svg></h2><p>Не нужно писать ТЗ на 20 страниц и искать отдельно дизайнера, программиста и админа.</p></div>
     <ol class="steps">
-      <li><svg class="cells n wait" data-text="1" data-on="view" aria-hidden="true"></svg><b>Погружаюсь в задачу</b><p>Хватит голосового или пары строк в Telegram. Сам задам нужные вопросы и предложу решение.</p></li>
-      <li><svg class="cells n wait" data-text="2" data-on="view" aria-hidden="true"></svg><b>Показываю живое демо</b><p>Быстро собираю рабочий прототип на ваших данных, чтобы вы видели результат, а не макеты.</p></li>
-      <li><svg class="cells n wait" data-text="3" data-on="view" aria-hidden="true"></svg><b>Довожу до идеала</b><p>Вношу правки, проверяю всё на телефоне и компьютере, подключаю формы, бронь или оплату.</p></li>
-      <li><svg class="cells n wait" data-text="4" data-on="view" aria-hidden="true"></svg><b>Запускаю и сопровождаю</b><p>Ставлю на хостинг, привязываю домен и остаюсь на связи: обновляю тексты, меню и цены.</p></li>
+      <li><svg class="cells n wait" data-text="1" data-on="view" aria-hidden="true"></svg><b>Разбор задачи</b><p>Хватит голосового или пары строк в Telegram. Задам уточняющие вопросы и предложу решение.</p></li>
+      <li><svg class="cells n wait" data-text="2" data-on="view" aria-hidden="true"></svg><b>Живое демо</b><p>Собираю рабочий прототип на ваших данных до основной оплаты, чтобы вы видели результат в деле.</p></li>
+      <li><svg class="cells n wait" data-text="3" data-on="view" aria-hidden="true"></svg><b>Доработка и оплата</b><p>Вносите 50% предоплаты, правим детали, проверяем на телефоне и подключаем формы. Остаток перед запуском.</p></li>
+      <li><svg class="cells n wait" data-text="4" data-on="view" aria-hidden="true"></svg><b>Запуск и поддержка</b><p>Публикую проект, привязываю домен и остаюсь на связи. Могу взять обновления на ежемесячное сопровождение.</p></li>
     </ol>
   </section>
 
   <section class="wrap sec" id="about" aria-labelledby="h-about">
-    <div class="sec-h"><h2 id="h-about"><span class="sr">Обо мне</span><svg class="cells sec-t wait" data-text="ОБО МНЕ" data-on="view" aria-hidden="true"></svg></h2><p>Почему со мной спокойно работать.</p></div>
-    <div class="about solo">
-      <blockquote>
-        <p>Пять лет я управлял барами и знаю бизнес изнутри: владельцу нужен рабочий инструмент, который приводит гостей и стабильно работает в пятницу вечером. Поэтому беру проект целиком — от первой идеи до запуска и дальнейшего сопровождения.</p>
-        <footer>Александр Сахно</footer>
-      </blockquote>
-      <ul class="me">
-        <li><b>Один человек за всё</b><span>не придётся стыковать дизайнера, верстальщика и хостинг</span></li>
-        <li><b>Скорость за счёт ИИ</b><span>собираю за дни то, на что у студий уходят недели</span></li>
-        <li><b>Не пропадаю после запуска</b><span>беру на себя правки, обновления и поддержку</span></li>
-        <li><b>На связи в Telegram</b><span>спокойно, по делу и без лишней бюрократии</span></li>
-      </ul>
+    <div class="sec-h"><h2 id="h-about"><span class="sr">Обо мне</span><svg class="cells sec-t wait" data-text="ОБО МНЕ" data-on="view" aria-hidden="true"></svg></h2><p>Кто отвечает за результат и почему со мной спокойно работать.</p></div>
+    <div class="about">
+      <div class="portrait-wrap">
+        <img class="portrait" src="img/sasha.jpg" width="600" height="900" alt="Александр Сахно" loading="lazy">
+      </div>
+      <div class="about-body">
+        <blockquote>
+          <p>Пять лет я проработал в барах и прошёл путь от барбека до бар-менеджера. Знаю изнутри, как устроены заведения и локальный бизнес: владельцу нужен рабочий инструмент, который приводит гостей и стабильно работает в пятницу вечером. Сейчас делаю сайты, приложения и автоматизацию напрямую, без посредников.</p>
+          <footer>Александр Сахно</footer>
+        </blockquote>
+        <ul class="me">
+          <li><b>Один человек за всё</b><span>не придётся стыковать дизайнера, верстальщика и хостинг</span></li>
+          <li><b>Быстрый старт</b><span>первый рабочий прототип показываю за 1–2 дня на ваших данных</span></li>
+          <li><b>На связи после запуска</b><span>не пропадаю после сдачи, сам обновляю меню, цены и разделы</span></li>
+          <li><b>Официальная работа</b><span>оформляем договор, выдаю чеки самозанятого для бухгалтерии</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="faq" aria-labelledby="h-faq">
+    <div class="sec-h"><h2 id="h-faq"><span class="sr">Вопросы</span><svg class="cells sec-t wait" data-text="ВОПРОСЫ" data-on="view" aria-hidden="true"></svg></h2><p>Короткие ответы на частые вопросы перед стартом.</p></div>
+    <div class="faq">
+      <details>
+        <summary>Как оформляемся и как проходит оплата?</summary>
+        <p>Работаю по договору как самозанятый, после оплаты выставляю официальные чеки для вашей бухгалтерии. Сначала показываю живое демо на ваших данных. Если формат подходит, оплачиваете 50% и идём в доработку. Оставшиеся 50% переводите перед публикацией на ваш домен.</p>
+      </details>
+      <details>
+        <summary>Что если первое демо мне не подойдёт?</summary>
+        <p>На этапе первого показа вы ничем не рискуете. Если направление не совпало с вашими ожиданиями, мы или правим подачу, или спокойно расходимся без оплаты.</p>
+      </details>
+      <details>
+        <summary>Кому принадлежат сайт, код и домен?</summary>
+        <p>Всё полностью ваше. Домен оформляется на вас, а после завершения работы я передаю все исходники, репозитории и доступы к хостингу.</p>
+      </details>
+      <details>
+        <summary>Вы работаете только с ресторанами и барами?</summary>
+        <p>Нет, беру разные задачи: витрины для экспертов, боты, автоматизации и сервисы с оплатой. Опыт в общепите помогает быстрее понимать локальный бизнес и сферу услуг, но я не ограничиваюсь одной нишей.</p>
+      </details>
+      <details>
+        <summary>Что входит в ежемесячную поддержку от 3 000 ₽?</summary>
+        <p>Оплата и контроль хостинга, проверка доступности сайта и бота, регулярное обновление меню, цен, акций и небольшие правки по тексту или фото. Крупные новые разделы оцениваем отдельно.</p>
+      </details>
     </div>
   </section>
 </main>
@@ -371,9 +456,9 @@ h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--text);letter-spacing:-.025em}
     <p class="sr">Напишите мне</p>
     <svg class="cells wait" data-text="НАПИШИТЕ" data-fit="ПРИЛОЖЕНИЯ" data-on="view" aria-hidden="true"></svg>
     <div class="row">
-      <p class="lede">Нужен сайт, приложение или автоматизация? <span>Напишите в Telegram — обсудим задачу, и я предложу решение.</span></p>
+      <p class="lede">Есть задача по сайту, боту или автоматизации? <span>Напишите пару строк в Telegram. В течение дня отвечу со сроками, бюджетом и вариантом решения.</span></p>
       <div class="acts">
-        <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить проект в Telegram</a>
+        <a class="btn" href="https://t.me/onkhas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.2l6.4 2.2L18 7.5l-6.6 7.3 7.1 5.2L21 4Z"/><path d="M9.4 13.4v5.4l2.9-3"/></svg>Обсудить задачу в Telegram</a>
         <a class="ln" href="https://t.me/onkhas" target="_blank" rel="noopener">@onkhas</a>
         <a class="ln" href="https://github.com/onkhas1" target="_blank" rel="noopener">github.com/onkhas1</a>
       </div>

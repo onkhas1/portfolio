@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /manufaktura/
+Disallow: /cv-dev/
+Disallow: /cv-fintech/
